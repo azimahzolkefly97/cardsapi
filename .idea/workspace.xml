@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="739c7ca1-af6d-4fba-9a72-7121c661bcf4" name="Changes" comment="Initial commit of Cards API">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/CardsapiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/config/LoggingFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/controllers/CardController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/models/Card.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/repositories/CardRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/java/com/example/cardsapi/services/CardService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cardsapi/src/test/java/com/example/cardsapi/CardsapiApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3DMJjI6UqNcok6QHzr7XvvmNn7Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CardsapiApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.CardsapiApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="CardsapiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="cardsapi" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.cardsapi.CardsapiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Logical" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="739c7ca1-af6d-4fba-9a72-7121c661bcf4" name="Changes" comment="" />
+      <created>1778086142040</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778086142040</updated>
+      <workItem from="1778086147739" duration="1339000" />
+      <workItem from="1778087540459" duration="3474000" />
+      <workItem from="1778165553390" duration="2445000" />
+      <workItem from="1778170280185" duration="3485000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit of Cards API" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit of Cards API" />
+  </component>
+</project>
